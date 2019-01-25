@@ -6,12 +6,17 @@ sudo apt install build-essential
 sudo apt install libstdc++6
 sudo apt install libpopt-dev
 ```
+Note: using a raspberry is necessary to install this dependence:
+```
+sudo apt install raspberrypi-kernel-headers
+```
+
 Download peak linux driver 
 
 - https://github.com/ITVRoC/driver-instalation-files/tree/master/usb-can-peak 
 - https://www.peak-system.com/fileadmin/media/linux/index.htm
 
-Install peak linux driver version 8.6.0
+Install peak linux driver version 8.7.0
 ```
 make clean
 make
@@ -26,7 +31,8 @@ make NET=NO PCI=NO
 sudo make install 
 sudo modprobe pcan
 
-echo "i 0x0014 e" > /dev/pcan32 (rodar sempre que for reiniciada a conexão)
+// the command bellow needs to be run every initial connection
+echo "i 0x0014 e" > /dev/pcan32
 ```
 
 To check the device
