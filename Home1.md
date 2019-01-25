@@ -1,1 +1,0 @@
-The espeleorobo wiki has the configuration tutorials to configure all components embedded
