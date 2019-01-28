@@ -1,4 +1,4 @@
-# Settings maxon motors with EPOS User Interface
+## Settings maxon motors with EPOS User Interface
 
 * Select communication settings in communication
 ![](https://user-images.githubusercontent.com/22629772/51756169-8a188200-20a7-11e9-9505-4f8f6038358b.png)
@@ -36,3 +36,26 @@
 ![25](https://user-images.githubusercontent.com/22629772/51760097-d87e4e80-20b0-11e9-9898-91be407ea73b.png)
 ![26](https://user-images.githubusercontent.com/22629772/51760102-dae0a880-20b0-11e9-888a-5e8e06e486a7.png)
 ![27](https://user-images.githubusercontent.com/22629772/51760105-dcaa6c00-20b0-11e9-8052-8a8db0303ed2.png)
+
+#### Note: To transform the position unit [qc] to [degree] on the motor shaft:
+
+Before reduction
+```
+encoder_pulse_number = 1000
+quadrature_encoder_factor = 4
+
+counts_per_revolution = encoder_pulse_number * quadrature_encoder_factor = 4000
+```
+After reduction
+```
+encoder_pulse_number = 1000
+quadrature_encoder_factor = 4
+gear_factor = 123
+
+counts_per_revolution = encoder_pulse_number * quadrature_encoder_factor * gear_factor = 492000
+```
+
+Conversion equation:
+```
+qc = (492000 * degree) / 360
+```
