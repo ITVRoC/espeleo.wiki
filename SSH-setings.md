@@ -1,8 +1,9 @@
 ### Setting ssh
 
-Dependecies:
+- Dependecies
+```
 sudo apt install ssh openssh-server openssh-client
-
+```
 - First delete files in folder /home/.ssh to clean all older ssh
 
 - Create first connection (yes)
