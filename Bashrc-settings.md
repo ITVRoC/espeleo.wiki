@@ -1,4 +1,4 @@
-#### Add the follow lines at the end of the .bashrc file
+#### Add the follow lines at the end of the .bashrc file - NOTEBOOK
 
 - Local file: **~/.bashrc**
 - File content:
