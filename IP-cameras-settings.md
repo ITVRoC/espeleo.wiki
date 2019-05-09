@@ -12,9 +12,17 @@ espeleo
 ```
 vale16
 ```
-- Axis camera link
+- Axis camera link default
 ```
 rtsp://espeleo:vale16@192.168.1.200:554/axis-media/media.amp
+```
+- Axis camera link optimized
+```
+rtsp://espeleo:vale16@192.168.1.200:554/axis-media/media.amp?videocodec=h264&compression=10&color=1&resolution=640x360
+```
+- Axis camera cache
+```
+network-caching=20
 ```
 
 # Chinese camera settings
