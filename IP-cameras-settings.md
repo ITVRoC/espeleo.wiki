@@ -39,7 +39,13 @@ admin
 ```
 no password
 ```
-- Chinese camera link
+
+- Chinese camera link defalut
 ```
-rtsp://192.168.1.10:554/user=admin_password=_channel=1_stream=0.sdp
+rtsp://192.168.1.10:554/user=admin&password=&channel=1&stream=0.sdp
+```
+
+- Axis camera cache
+```
+network-caching=20
 ```
