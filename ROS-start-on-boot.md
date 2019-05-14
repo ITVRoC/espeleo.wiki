@@ -7,11 +7,12 @@ sudo adduser $USER dialout
 #### Define robot hostname
 ```
 sudo vim /etc/hostname
-- espeleo-robo
+    espeleo-robo
 ```
 
 #### Create a file to set the environment variables for ROS framework
-# such as hostname and master URI
+- such as hostname and master URI
+```
 sudo mkdir -p /etc/itv
 sudo vim /etc/itv/env.sh
 
@@ -20,8 +21,10 @@ sudo vim /etc/itv/env.sh
 	export ROS_MASTER_URI=http://$ROS_HOSTNAME:11311
 
 sudo chmod 755 /etc/itv/env.sh
+```
 
-# create the roscore service and enable it to start at boot
+#### Create the roscore service and enable it to start at boot
+```
 sudo vim /etc/systemd/system/roscore.service
 	[Unit]
 	After=NetworkManager.service time-sync.target
@@ -39,8 +42,10 @@ sudo vim /etc/systemd/system/roscore.service
 	[Install]
 	WantedBy=multi-user.target
 sudo systemctl enable roscore.service
+```
 
-# create the espeleo service to start all required nodes for the robot
+#### create the espeleo service to start all required nodes for the robot
+```
 sudo vim /etc/systemd/system/espeleo_ros.service
 	[Unit]
 	Requires=roscore.service
@@ -54,8 +59,9 @@ sudo vim /etc/systemd/system/espeleo_ros.service
 	WantedBy=multi-user.target
 
 sudo systemctl enable espeleo_ros.service
-
-# configure the espeleo start script with LOG file and ROS nodes 
+```
+#### configure the espeleo start script with LOG file and ROS nodes
+```
 sudo vim /usr/sbin/espeleo_ros_start
 	#!/bin/bash
 
@@ -96,3 +102,4 @@ sudo vim /usr/sbin/espeleo_ros_start
 	echo "$PID" > $log_path/espeleo_ros.pid
 	wait "$PID"
 sudo chmod 755 /usr/sbin/espeleo_ros_start
+```
