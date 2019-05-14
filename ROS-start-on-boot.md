@@ -44,7 +44,7 @@ sudo vim /etc/systemd/system/roscore.service
 sudo systemctl enable roscore.service
 ```
 
-#### create the espeleo service to start all required nodes for the robot
+#### Create the espeleo service to start all required nodes for the robot
 ```
 sudo vim /etc/systemd/system/espeleo_ros.service
 	[Unit]
@@ -60,7 +60,7 @@ sudo vim /etc/systemd/system/espeleo_ros.service
 
 sudo systemctl enable espeleo_ros.service
 ```
-#### configure the espeleo start script with LOG file and ROS nodes
+#### Configure the espeleo start script with LOG file and ROS nodes
 ```
 sudo vim /usr/sbin/espeleo_ros_start
 	#!/bin/bash
@@ -101,5 +101,6 @@ sudo vim /usr/sbin/espeleo_ros_start
 	log info "espeleo_ros: Started roslaunch as background process, PID $PID, ROS_LOG_DIR=$ROS_LOG_DIR"
 	echo "$PID" > $log_path/espeleo_ros.pid
 	wait "$PID"
+
 sudo chmod 755 /usr/sbin/espeleo_ros_start
 ```
