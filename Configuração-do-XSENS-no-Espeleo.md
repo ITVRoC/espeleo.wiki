@@ -1,6 +1,6 @@
 # Introdução
 
-Esta página descreve como é feita a configuração da IMU XSENS para funcionar no sistema ROS do EspeleoRobô.
+Esta página descreve como é feita a configuração da IMU XSENS para funcionar especificamente no sistema ROS do EspeleoRobô.
 
 ## Instalação do XSENS no ROS
 
