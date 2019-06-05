@@ -7,6 +7,8 @@
   - **99-persistent-joystick.rules**
 - File content: 
   - **KERNEL=="js?", ATTRS{idVendor}=="045e", ATTRS{idProduct}=="0719", ACTION=="add", SYMLINK+="input/espeleo_joy"**
+- Restart UDEV daemon (to reload all rules and prevent restarting the computer):
+  - `sudo udevadm control --reload-rules && sudo udevadm trigger`
 
 - To check the idVendor and id Product, follow the commands below
 ```
