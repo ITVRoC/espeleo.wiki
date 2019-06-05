@@ -6,7 +6,7 @@
 - File name: 
   - **99-persistent-joystick.rules**
 - File content: 
-  - **KERNEL=="js?", ATTRS{idVendor}=="045e", ATTRS{idProduct}=="02dd", ACTION=="add"SYMLINK+="input/espeleo_joy"**
+  - **KERNEL=="js?", ATTRS{idVendor}=="045e", ATTRS{idProduct}=="0719", ACTION=="add", SYMLINK+="input/espeleo_joy"**
 
 - To check the idVendor and id Product, follow the commands below
 ```
