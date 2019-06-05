@@ -96,6 +96,7 @@ sudo vim /usr/sbin/espeleo_ros_start
 	export ROS_LOG_DIR=$log_path
 	roslaunch espeleo_locomotion espeleo_locomotion_wheels_driver.launch &
 	roslaunch espeleo_io espeleo_io.launch &
+        roslaunch ros_service_store_rtsp store_rtsp_service.launch &
 	PID=$!
 
 	log info "espeleo_ros: Started roslaunch as background process, PID $PID, ROS_LOG_DIR=$ROS_LOG_DIR"
