@@ -26,6 +26,7 @@ sudo chmod 755 /etc/itv/env.sh
 
 #### Create the roscore service and enable it to start at boot
 ```
+sudo ln -s $(rospack find espeleo_bringup)/cfg/roscore.service /etc/systemd/system/roscore.service
 sudo vim /etc/systemd/system/roscore.service
 	[Unit]
 	After=NetworkManager.service time-sync.target
@@ -47,6 +48,7 @@ sudo systemctl enable roscore.service
 
 #### Create the espeleo service to start all required nodes for the robot
 ```
+sudo ln -s $(rospack find espeleo_bringup)/cfg/espeleo_ros.service /etc/systemd/system/espeleo_ros.service
 sudo vim /etc/systemd/system/espeleo_ros.service
 	[Unit]
 	Requires=roscore.service
