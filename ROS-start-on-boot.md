@@ -26,7 +26,7 @@ sudo chmod 755 /etc/itv/env.sh
 
 #### Create the roscore service and enable it to start at boot
 ```
-sudo ln -s $(rospack find espeleo_bringup)/cfg/roscore.service /etc/systemd/system/roscore.service
+sudo systemctl enable $(rospack find espeleo_bringup)/cfg/roscore.service
 sudo vim /etc/systemd/system/roscore.service
 	[Unit]
 	After=NetworkManager.service time-sync.target
@@ -46,9 +46,27 @@ sudo vim /etc/systemd/system/roscore.service
 sudo systemctl enable roscore.service
 ```
 
+#### Create the service to start the CAN0 interface
+```
+sudo systemctl enable $(rospack find espeleo_bringup)/cfg/can0_bringup.service
+sudo vim /etc/systemd/system/can0_bringup.service
+	[Unit]
+	Description=Setup SocketCAN interface can0
+	After=multi-user.target roscore
+	[Service]
+	Type=oneshot
+	RemainAfterExit=yes
+	ExecStart=/bin/bash -c "source /opt/ros/kinetic/setup.bash; source /etc/itv/env.sh; source /home/espeleo/catkin_ws/devel/setup.bash; bash $(rospack find espeleo_bringup)/cfg/restart_can_socket.sh;"
+	ExecStop=/bin/bash -c "source /opt/ros/kinetic/setup.bash; source /etc/itv/env.sh; source /home/espeleo/catkin_ws/devel/setup.bash; bash $(rospack find espeleo_bringup)/cfg/stop_can_socket.sh;"
+	[Install]
+	WantedBy=multi-user.target
+
+sudo systemctl enable can0_bringup.service
+```
+
 #### Create the espeleo service to start all required nodes for the robot
 ```
-sudo ln -s $(rospack find espeleo_bringup)/cfg/espeleo_ros.service /etc/systemd/system/espeleo_ros.service
+sudo systemctl enable $(rospack find espeleo_bringup)/cfg/espeleo_ros.service 
 sudo vim /etc/systemd/system/espeleo_ros.service
 	[Unit]
 	Requires=roscore.service
