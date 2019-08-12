@@ -14,6 +14,7 @@ sudo vim /etc/hostname
 - such as hostname and master URI
 ```
 sudo mkdir -p /etc/itv
+sudo ln /home/espeleo/catkin_ws/src/espeleo_bringup/cfg/itv_env.sh /etc/itv/env.sh
 sudo vim /etc/itv/env.sh
 
 	#!/bin/sh
