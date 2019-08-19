@@ -1,3 +1,22 @@
+# SVBC camera setings
+
+- SVBC camera IP:PORT
+```
+192.168.1.123:554
+```
+- SVBC camera user
+```
+admin
+```
+- SVBC camera password
+```
+123456
+```
+- SVBC camera link default
+```
+rtsp://espeleo:123456@192.168.1.123:554/h264_stream
+```
+
 # Axis camera setings
 
 - Axis camera IP:PORT
