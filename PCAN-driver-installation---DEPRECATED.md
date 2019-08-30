@@ -1,4 +1,5 @@
-## Install peak linux driver to communicate with ROS_EPOSMCD (OLD COMMUNICATION)
+## Deprecated since driver PEAK now is in linux kernel
+## Install PEAK linux driver to communicate
 
 Required to install peak linux driver
 ```
