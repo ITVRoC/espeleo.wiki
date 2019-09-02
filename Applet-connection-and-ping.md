@@ -21,3 +21,18 @@ Download and install .deb in the link bellow:
 ```
 http://salseeg.github.io/ping-indicator/
 ```
+
+Create file:
+gedit ~/.config/upstart/pingApplet.conf
+
+Copy this to file;
+```
+description "Open Ping monitor on GUI login"
+start on desktop-start
+task
+script
+# Commands
+ping-indicator &
+end script
+```
+Logout of the current session & Login again for the changes to take effect.
