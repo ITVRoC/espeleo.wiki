@@ -23,9 +23,11 @@ http://salseeg.github.io/ping-indicator/
 ```
 
 Create file:
+```
 gedit ~/.config/upstart/pingApplet.conf
+```
 
-Copy this to file;
+Copy this to file:
 ```
 description "Open Ping monitor on GUI login"
 start on desktop-start
