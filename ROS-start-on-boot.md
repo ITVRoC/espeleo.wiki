@@ -26,7 +26,7 @@ sudo chmod 755 /etc/itv/env.sh
 
 #### Create the roscore service and enable it to start at boot
 ```
-sudo systemctl enable $(rospack find espeleo_bringup)/service_files/roscore.service
+sudo cp $(rospack find espeleo_bringup)/service_files/roscore.service /etc/systemd/system/
 sudo vim /etc/systemd/system/roscore.service
 	[Unit]
 	After=NetworkManager.service time-sync.target
@@ -48,7 +48,7 @@ sudo systemctl enable roscore.service
 
 #### Create the service to start the CAN0 interface
 ```
-sudo systemctl enable $(rospack find espeleo_bringup)/service_files/can0_bringup.service
+sudo cp $(rospack find espeleo_bringup)/service_files/can0_bringup.service /etc/systemd/system/
 sudo vim /etc/systemd/system/can0_bringup.service
 	[Unit]
 	Description=Setup SocketCAN interface can0
@@ -66,7 +66,7 @@ sudo systemctl enable can0_bringup.service
 
 #### Create the espeleo service to start all required nodes for the robot
 ```
-sudo systemctl enable $(rospack find espeleo_bringup)/service_files/espeleo_ros.service 
+sudo cp $(rospack find espeleo_bringup)/service_files/espeleo_ros.service /etc/systemd/system/
 sudo vim /etc/systemd/system/espeleo_ros.service
 	[Unit]
 	Requires=roscore.service
