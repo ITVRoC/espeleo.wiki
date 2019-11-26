@@ -125,3 +125,12 @@ sudo vim /usr/sbin/espeleo_ros_start
 
 sudo chmod 755 /usr/sbin/espeleo_ros_start
 ```
+#### Edit /etc/hosts with ROS_MASTER_URI IP
+```
+espeleo_ip    espeleo-robo
+espeleo_ip    espeleo-robo.local
+
+example:
+192.168.1.4    espeleo-robo
+192.168.1.4    espeleo-robo.local
+```
