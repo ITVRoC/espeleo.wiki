@@ -21,8 +21,15 @@ Uma barra azul aparecerá logo abaixo das abas, clique em Apply para aplicar as 
 
 ## Configurando o Access Point:
 
+Acesse a aba NETWORK <br/>
+Altere o campo IP Address para 192.168.1.20 
+
+![](https://user-images.githubusercontent.com/44046504/69885882-39bd1280-12be-11ea-9db5-0bcecc51367d.jpg)
+
 Acesse a aba WIRELESS<br/>
 Em Wireless Mode selecione **Access Point**
+
+![](https://user-images.githubusercontent.com/44046504/69885891-46da0180-12be-11ea-981d-c1df7803964b.jpg)
 
 Clique em Change no fim da página.<br/>
 Uma barra azul aparecerá logo abaixo das abas, clique em Apply para aplicar as modificações feitas.
@@ -32,9 +39,14 @@ Uma barra azul aparecerá logo abaixo das abas, clique em Apply para aplicar as 
 Acesse a aba NETWORK <br/>
 Altere o campo IP Address para 192.168.1.21 
 
+![](https://user-images.githubusercontent.com/44046504/69885833-e8148800-12bd-11ea-8f51-815e724c5bae.png)
+
 Acesse a aba WIRELESS <br/>
 Clique em Change no fim da página. <br/>
 Em Wireless Mode selecione **Station**.
+
+
+![station](https://user-images.githubusercontent.com/44046504/69885852-12fedc00-12be-11ea-9ab0-6203498abe02.jpg)
 
 Clique em Change no fim da página.<br/>
 Uma barra azul aparecerá logo abaixo das abas, clique em Apply para aplicar as modificações feitas.
