@@ -59,6 +59,9 @@ Após essas configurações os rádios devem se conectar automaticamente, pois o
 No rádio configurado como station acesse a aba WIRELESS.<br/>
 Ao lado do campo SSID clique em Select. Na janela que será aberta, selecione o AP correto para conexãoe clique em **Lock to AP**.
 
+![](https://user-images.githubusercontent.com/44046504/69886913-30827480-12c3-11ea-887f-6a8795556692.jpg)
+
+
 **Atenção: As configurações só são salvas após clicar em Apply**
 
 
