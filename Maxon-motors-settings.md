@@ -1,3 +1,21 @@
+## Hardware required
+
+- A EPOS MCD motor *insert image here*
+- An RS232 data cable with power connectors (to communicate and configure the motor, CAN is not available for motor setup) *insert image here*
+- A USB-SERIAL converter to connect the motor to the computer *insert image here*
+- An CAN data cable to send commands and test the robot motor connections and control software *insert image here*
+- A CAN-USB connector (for this guide I'm using a black PEAK) *insert image here*
+- A programmable DC power supply (12v) *insert image here*
+
+## Software required
+
+### Using a virtual machine
+All the configs in this tutorial are performed using a Virtualbox Windows 7 virtual machine, with USB2.0 drivers activated. *No real Windows hardware is needed!*.
+
+### Download the EPOS Graphical User Interface for config (EPOS Studio is larger and not needed for now)
+https://www.maxongroup.com/medias/sys_master/root/8834319679518/EPOS-UserInterface-En.zip
+
+
 ## Settings maxon motors with EPOS User Interface
 
 * Select communication settings in communication
@@ -34,7 +52,7 @@
 ![23](https://user-images.githubusercontent.com/22629772/51760092-d6b48b00-20b0-11e9-9282-798b37c7dae8.png)
 ![24](https://user-images.githubusercontent.com/22629772/51760094-d7e5b800-20b0-11e9-8f75-072da99f6fd8.png)
 ![25](https://user-images.githubusercontent.com/22629772/51760097-d87e4e80-20b0-11e9-9898-91be407ea73b.png)
-![26](https://user-images.githubusercontent.com/22629772/51760102-dae0a880-20b0-11e9-888a-5e8e06e486a7.png)
+![26](https://user-images.githubusercontent.com/2656938/126886524-2fdeb32d-15be-44fa-b18c-9597daf76723.png)
 ![27](https://user-images.githubusercontent.com/22629772/51760105-dcaa6c00-20b0-11e9-8052-8a8db0303ed2.png)
 
 #### Note: To transform the position unit [qc] to [degree] on the motor shaft:
