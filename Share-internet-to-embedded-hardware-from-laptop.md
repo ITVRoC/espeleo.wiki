@@ -1,4 +1,4 @@
-#### The easiest way to share internet with embedded hardware with no GUI or no wifi interface pre-installed using internet on ITV.
+#### The easiest way to share internet with embedded hardware, like NUC or Raspberry, with no GUI or no wifi interface pre-installed using internet on ITV.
 
 1. Connect the embedded hardware to a laptop with internet access using a ethernet cable
 2. On laptop go to wired connection settings
