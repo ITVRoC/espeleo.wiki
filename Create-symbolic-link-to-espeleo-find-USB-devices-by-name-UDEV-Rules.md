@@ -16,7 +16,7 @@ KERNEL=="js?", ATTRS{idVendor}=="045e", ATTRS{idProduct}=="0719", ACTION=="add",
 ```
 - Restart UDEV daemon (to reload all rules and prevent restarting the computer):
 ```
-sudo udevadm control --reload-rules && sudo udevadm trigger`
+sudo udevadm control --reload-rules && sudo udevadm trigger
 ```
 
 ### For the arduino
