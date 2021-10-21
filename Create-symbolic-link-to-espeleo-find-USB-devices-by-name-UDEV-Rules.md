@@ -1,5 +1,5 @@
 ### Check the idVendor and idProduct
-If the values is different from bellow tutorial remember to update the file content
+Check the IDvendor and IDproduct of your device, if the values are different from bellow tutorial remember to update the file content
 ```
 lsusb
 sudo lsusb -v
@@ -31,5 +31,5 @@ KERNEL=="ttyUSB?", ATTRS{idVendor}=="1a86", ATTRS{idProduct}=="7523", ACTION=="a
 ```
 - Restart UDEV daemon (to reload all rules and prevent restarting the computer):
 ```
-sudo udevadm control --reload-rules && sudo udevadm trigger`
+sudo udevadm control --reload-rules && sudo udevadm trigger
 ```
