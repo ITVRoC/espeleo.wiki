@@ -7,3 +7,7 @@ hostname: espeleo-nuc
 user: espeleo
 password: espeleo
 ```
+
+### Install ROS Melodic
+
+http://wiki.ros.org/melodic/Installation/Ubuntu
